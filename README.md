@@ -1,122 +1,116 @@
-<h1 align="left">Hey 👋 What's up, I am Roxy</h1>
-
-###
-
-<div align="center">
-  <img height="200" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExano3cmEyeTVqdTJ0cjdlNHBjYXljdGtyaXp0NHU4NGY1cDhzcWlwMSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/clnORRzuaBV7rNisCP/giphy.gif"  />
-</div>
-
-###
-
-<p align="left">Roxy is a 23-year-old man, recently graduated in B.S Information Technology, he is a full-stack web developer.</p>
-
-###
-
-<h2 align="left">Socials</h2>
-
-###
-
-<div align="left">
-  <a href="https://www.linkedin.com/in/merced-roxy-51b193328?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
-  <a href="https://mailto:mercedroxy@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
-  </a>
-</div>
-
-###
-
-<h2 align="left">About me</h2>
-
-###
-
-<p align="left">📚 I'm currently learning Go lang. Go lang is great, I want to add it on my backend technology, and something to build with it.<br><br>🎯 Goals: First of all, why I make this Readme profile because I wanted to land a job, but my goal is to build something special or be part of a great project</p>
-
-###
+<!--
+  GitHub Profile README
+  IMPORTANT: Replace YOUR_GITHUB_USERNAME with your actual GitHub username.
+-->
 
 <div align="center">
-  <img height="200" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZWlzbWV6Z2ltcmFkNG53aHpsaTh1YWJzeG41YWZtOGhidzl5NXV5bCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Ws6T5PN7wHv3cY8xy8/giphy.gif"  />
+
+# Hello, World! 👋 I'm a Full-Stack Developer
+
+### Building reliable applications. Learning continuously. Exploring open source.
+
+<br/>
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer;Vue.js+%7C+TypeScript+%7C+Node.js;Building+practical+and+secure+applications;Linux+%26+Open-Source+Enthusiast)](https://git.io/typing-svg)
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME)
+[![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=0e75b6)](https://github.com/YOUR_GITHUB_USERNAME)
+
 </div>
 
-###
+---
 
-<h2 align="left">Technologies</h2>
+## `$ whoami`
 
-###
+I'm a full-stack developer passionate about building useful, maintainable, and secure web applications.
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" height="40" alt="vuejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/nodedotjs/339933" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/postgresql/4169E1" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="40" alt="sqlite logo"  />
-</div>
+I enjoy working across the entire development stack, from designing responsive user interfaces to building backend services, APIs, and database architectures.
 
-###
+- 💻 Focused on full-stack web development.
+- 🔧 Building applications with Vue.js, TypeScript, and Node.js.
+- 🏗️ Interested in clean architecture and maintainable code.
+- 🔐 Exploring application security and backend engineering.
+- 🐧 Linux and open-source enthusiast.
+- 📚 Always learning and improving my development skills.
 
-<h2 align="left">Experience</h2>
+---
 
-###
+## `$ tech-stack`
 
-<h3 align="center">Intern | Front-End Web Developer</h3>
+### Frontend
 
-###
+[![Frontend](https://skillicons.dev/icons?i=vue,ts,js,html,css,tailwind,vite,pinia)](https://skillicons.dev)
 
-<p align="center">Internship at the Department of Education - Division of Cavite as a Front-End Web Developer</p>
+### Backend & Database
 
-###
+[![Backend](https://skillicons.dev/icons?i=nodejs,postgres,sqlite)](https://skillicons.dev)
 
-<p align="left">- Built the front-end of an appoinment entry management system in collaboration with backend developer, using Laravel blade, Tailwind CSS, FlowBite and JavaScript to create responsive and clean UI.<br>- Implemented Dark mode with Tailwind CSS and JavaScript, improving user experience and accessibility.</p>
+**Also working with:** Hono, Drizzle ORM, REST APIs.
 
-###
+### Tools & Environment
 
-<p align="left">______________________________________________________________________________________________________________________________________________________</p>
+[![Tools](https://skillicons.dev/icons?i=git,github,vscode,linux,fedora,npm)](https://skillicons.dev)
 
-###
+---
 
-<h3 align="center">Freelance | Full-Stack Web Develeoper</h3>
+## `$ current-focus`
 
-###
+| Area | Focus |
+|---|---|
+| Frontend | Vue 3, TypeScript, responsive UI |
+| Backend | Node.js, Hono, REST API design |
+| Database | PostgreSQL, Drizzle ORM |
+| Architecture | Vertical slices, maintainable systems |
+| Security | Authentication, authorization, API protection |
+| Environment | Linux, Git, open-source tools |
 
-<p align="center">Commissioned project | Vitapulse</p>
+---
 
-###
+## `$ featured-projects`
 
-<p align="center">-Developed a full-stack web application for 1 client using VueJs, HonoJs, Bun, PostgreSQL and Supabase, delivering responsive and scalable solutions.</p>
+### Internship Management System
 
-###
+A full-stack web application focused on managing internship applications, student placements, endorsements, attendance, and administrative workflows.
 
-<h2 align="left">Projects</h2>
+**Technologies:** Vue 3 · TypeScript · Node.js · Hono · Drizzle ORM · PostgreSQL · Tailwind CSS
 
-###
+> Replace this section with links to your public repositories when ready.
 
-<h3 align="center">Vitapulse</h3>
+---
 
-###
-
-<p align="center">Monitor blood pressure and pulse rate, the data is coming from Google spreadsheet where ESP32 adds its readings.</p>
-
-###
-
-<a align="center" href="https://vitapulse-app.onrender.com" align="center">https://vitapulse-app.onrender.com/</a>
-
-###
+## `$ github-stats`
 
 <div align="center">
-  <img height="200" src="https://drive.google.com/u/0/drive-viewer/AKGpihYAmFlQ5Tb4CUJoqH1za7tU-pQWKzEQ2dvIZEuSpYA3ccgnb-_dUwZcbI5uRhiFVwfYStl4Cywec6V9R1r311p53-0G5aeuGRs=s1600-rw-v1"  />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Most Used Languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=github-dark-blue&hide_border=true" alt="GitHub Contribution Streak" />
+
 </div>
 
-###
+---
+
+## `$ beyond_the_code`
+
+Outside of development, I'm interested in:
+
+- 🐧 Linux and desktop customization.
+- 🔒 Privacy, security, and digital freedom.
+- 🌐 Open-source software and self-hosting.
+- 🧠 Continuous learning and problem-solving.
+
+---
 
 <div align="center">
-  <img height="200" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExa3V0ZmE1cGE0NDUzMzAzM2RxYW4xY2czaXZuNWtyZW5yd2k4dW94dyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/i21tixUQEE7TEqwmYa/giphy.gif"  />
-</div>
 
-###
+### "Great software is built through curiosity, consistency, and continuous improvement."
+
+**Thanks for visiting my profile!** 🚀
+
+</div>
