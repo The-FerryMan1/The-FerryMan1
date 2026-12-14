@@ -51,7 +51,7 @@ I enjoy working across the entire development stack, from designing responsive u
 
 ### Tools & Environment
 
-[![Tools](https://skillicons.dev/icons?i=git,github,vscode,linux,fedora,npm)](https://skillicons.dev)
+[![Tools](https://skillicons.dev/icons?i=git,github,vscode,linux,npm)](https://skillicons.dev)
 
 ---
 
