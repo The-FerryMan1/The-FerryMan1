@@ -45,7 +45,7 @@ I enjoy working across the entire development stack, from designing responsive u
 
 ### Backend & Database
 
-[![Backend](https://skillicons.dev/icons?i=nodejs,postgres,sqlite)](https://skillicons.dev)
+[![Backend](https://skillicons.dev/icons?i=nodejs,dotnet,postgres,sqlite)](https://skillicons.dev)
 
 **Also working with:** Hono, Drizzle ORM, REST APIs.
 
